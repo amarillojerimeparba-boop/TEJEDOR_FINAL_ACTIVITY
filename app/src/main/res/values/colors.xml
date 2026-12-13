@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="parchment_bg">#FAF6F0</color>
+    <color name="card_surface">#FFFDF9</color>
+    <color name="ink_dark">#1E1B18</color>
+    <color name="ink_muted">#6E655F</color>
+    <color name="red_primary">#D32F2F</color>
+    <color name="red_dark">#B71C1C</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="terracotta">#D32F2F</color>
+    <color name="terracotta_dark">#B71C1C</color>
+    <color name="sage_accent">#D32F2F</color>
+    <color name="sage_light">#FFEBEE</color>
+    <color name="border_warm">#E3D9CC</color>
+</resources>
